@@ -122,3 +122,10 @@ A prebuilt APK may be attached to [GitHub Releases](https://github.com/arjncx-la
 ## License
 
 All rights reserved unless otherwise stated by the repository owner.
+
+---
+
+## FAQ
+
+- **Can PyPhone run Python 3.13 offline on Android?**
+  Yes. PyPhone bundles a Python 3.13 Chaquopy runtime with the native Sora code editor so you can write and run Python scripts completely offline on Android.
